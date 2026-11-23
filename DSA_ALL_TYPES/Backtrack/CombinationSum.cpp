@@ -63,7 +63,7 @@ int main() {
     vector<vector<int>> result =
         obj.combinationSum(candidates, target);
 
-    cout << "Combinations:" << endl;
+    cout << endl << "Combinations:" << endl;
 
     for (vector<int> combination : result) {
 
@@ -89,40 +89,40 @@ int main() {
 
 
 
-class Solution {
-public:
+// class Solution {
+// public:
 
-    void combination(vector<int>& candidates, int target, int index, vector<int>& current, vector<vector<int>>& ans){
+//     void combination(vector<int>& candidates, int target, int index, vector<int>& current, vector<vector<int>>& ans){
 
-        if(target == 0){
-            ans.push_back(current);
-            return;
-        }
+//         if(target == 0){
+//             ans.push_back(current);
+//             return;
+//         }
 
-        if(index == candidates.size())
-            return; 
+//         if(index == candidates.size())
+//             return; 
 
-        if(candidates[index] <= target){
-            current.push_back(candidates[index]);
+//         if(candidates[index] <= target){
+//             current.push_back(candidates[index]);
 
-            combination(candidates, target - candidates[index], index, current, ans);
+//             combination(candidates, target - candidates[index], index, current, ans);
 
-            current.pop_back();
-        }
-            combination(candidates, target, index + 1, current, ans);
+//             current.pop_back();
+//         }
+//             combination(candidates, target, index + 1, current, ans);
 
-    }
+//     }
 
-    vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
+//     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
 
-        vector<int>current;
-        vector<vector<int>>ans;
-        int index = 0;
+//         vector<int>current;
+//         vector<vector<int>>ans;
+//         int index = 0;
             
-        combination(candidates,target,index,current,ans);
-        return ans;
+//         combination(candidates,target,index,current,ans);
+//         return ans;
         
-    }
-};
+//     }
+// };
 
     
