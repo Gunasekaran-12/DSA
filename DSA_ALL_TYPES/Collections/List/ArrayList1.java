@@ -1,3 +1,5 @@
+package Collections.List;
+
 import java.util.*;
 
 public class ArrayList1 {
@@ -51,6 +53,14 @@ public class ArrayList1 {
 
 
         System.out.println(list.get(2));
+
+         // 12. FIRST AND LAST
+        System.out.println(list.getFirst());
+        System.out.println(list.getLast());
+
+        // clear
+        // list.clear();
+
         System.out.println(list);
 
     }

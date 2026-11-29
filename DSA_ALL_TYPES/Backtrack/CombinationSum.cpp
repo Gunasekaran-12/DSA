@@ -56,9 +56,10 @@ int main() {
 
     Solution obj;
 
-    vector<int> candidates = {2, 3, 6, 7};
+    // vector<int> candidates = {2, 3, 6, 7};
+    vector<int> candidates = {1,2,3};
 
-    int target = 7;
+    int target = 4;
 
     vector<vector<int>> result =
         obj.combinationSum(candidates, target);
