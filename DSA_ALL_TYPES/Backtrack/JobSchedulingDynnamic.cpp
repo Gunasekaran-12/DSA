@@ -17,24 +17,21 @@ int main(){
     }
     sort(jobs.begin(),jobs.end());
 
-    
     vector<int>ends(n);
-    
+
     for(int i = 0; i < n; i ++){
         ends[i] = jobs[i][0];
     }
-    
-    vector<int>dp(n+1,0);
+
+    vector<int>dp(n);
 
     for(int i = 1; i <= n; i ++){
-
         int s = jobs[i-1][1];
         int p = jobs[i-1][2];
-        
+
         int j = upper_bound(ends.begin(),ends.begin() + i - 1 , s) - ends.begin();
 
         dp[i] = max(dp[i-1], p + dp[j]);
-
     }
 
     cout<<dp[n];
