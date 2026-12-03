@@ -1,5 +1,8 @@
-class Solution {
-    public boolean stoneGame(int[] piles) {
+import java.util.*;
+
+public class StoneI {
+
+    public static boolean stoneGame(int[] piles) {
 
         int n = piles.length;
 
@@ -26,5 +29,14 @@ class Solution {
         }
 
         return dp[0][n - 1] > 0;
+    }
+
+    public static void main(String[] args) {
+
+        int[] piles = {5, 3, 4, 5};
+
+        boolean result = stoneGame(piles);
+
+        System.out.println(result);
     }
 }
