@@ -31,6 +31,7 @@ public class maxSubarraySumCircular {
         }
 
         // Handle all negative elements
+        // Handle all negative elements
         if (maxSum < 0) {
             return maxSum;
         }
